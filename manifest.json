@@ -1,0 +1,9 @@
+{
+  "name": "RJD Frothy Friend's Cafe",
+  "short_name": "RJD Cafe",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f1e7",
+  "theme_color": "#2e1e0f"
+}

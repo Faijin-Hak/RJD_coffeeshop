@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#2e1e0f">
+  <meta name="description" content="RJD Frothy Friend's Cafe — Brewing warmth in every cup. Hot and iced coffee in Talayan, Maguindanao.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="RJD Frothy Friend's Cafe">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=no">
+  <title>RJD Frothy Friend's Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+
+  <!-- NAVBAR WITH LOGO -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="images/shop-logo.png" alt="RJD Frothy Friend's Cafe Logo" class="nav-logo" onerror="this.style.display='none'">
+      <span>RJD Frothy Friend's Cafe</span>
+    </div>
+  </header>
+
+  <!-- Hero Section with Image Slider -->
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="slide active" style="background-image: url('images/silde3.jpg');"></div>
+      <div class="slide" style="background-image: url('images/slide11.jpg');"></div>
+      <div class="slide" style="background-image: url('images/silde3.jpg');"></div>
+      <div class="slide" style="background-image: url('images/slide3.jpg');"></div>
+      <div class="slide" style="background-image: url('images/slide3.jpg');"></div>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="fireflies" aria-hidden="true"></div>
+    <div class="slider-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+      <span class="dot" data-slide="3"></span>
+      <span class="dot" data-slide="4"></span>
+    </div>
+
+    <div class="hero-content">
+      <img src="images/logo.png" alt="RJD Frothy Friend's Cafe Logo" class="hero-logo fade-up" onerror="this.style.display='none'">
+      <div class="origin">Talayan &nbsp; · &nbsp; Maguindanao</div>
+      <h1>RJD Frothy<br><em>Friend's Cafe</em></h1>
+      <a href="#menu" class="btn fade-up delay-2"><i class="offline-icon" aria-hidden="true">☕</i> View Our Menu</a>
+      <a class="best-link" href="#best-sellers"><span aria-hidden="true">★</span> Best Sellers</a>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <section id="best-sellers" aria-labelledby="best-heading" hidden>
+      <div class="best-header">
+        <div>
+          <p class="best-label">★ &nbsp; Café favorites</p>
+          <h2 id="best-heading">Best Sellers</h2>
+        </div>
+        <div class="best-controls" hidden>
+          <button type="button" aria-label="Previous coffee">‹</button>
+          <button type="button" aria-label="Next coffee">›</button>
+        </div>
+      </div>
+      <div class="best-row"></div>
+      <dialog class="best-preview" aria-labelledby="best-name">
+        <form method="dialog"><button aria-label="Close photo">×</button></form>
+        <div class="best-photo"></div>
+        <h3 id="best-name"></h3>
+      </dialog>
+    </section>
+
+    <!-- MENU SECTION -->
+    <div id="menu" class="fade-up delay-2">
+      <h2 class="section-title">Our Menu</h2>
+    </div>
+
+    <div class="menu-tabs fade-up delay-3">
+      <button class="menu-tab active" data-category="all">
+        <i class="offline-icon" aria-hidden="true">▦</i> All
+      </button>
+      <button class="menu-tab" data-category="hot">
+        <i class="offline-icon" aria-hidden="true">☕</i> Hot Coffee
+      </button>
+      <button class="menu-tab" data-category="iced">
+        <i class="offline-icon" aria-hidden="true">❄</i> Cold
+      </button>
+      <button class="menu-tab" data-category="soda">
+        <i class="offline-icon" aria-hidden="true">🥂</i> Fruit Soda
+      </button>
+    </div>
+
+    <div class="menu-grid fade-up delay-4">
+
+      <!-- HOT COFFEE ITEMS -->
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/nato.jpg" alt="Espresso" loading="lazy">
+        </div>
+        <h3>Frappuccino</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/Amirecano.png" alt="Americano" loading="lazy">
+        </div>
+        <h3>Americano</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/cappuccino.png" alt="Cappuccino" loading="lazy">
+        </div>
+        <h3>Cappuccino</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/latte.jpg" alt="Café Latte" loading="lazy">
+        </div>
+        <h3>Café Latte</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/mocha.jpg" alt="Mocha" loading="lazy">
+        </div>
+        <h3>Mocha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/caramel.png" alt="Caramel Macchiato" loading="lazy">
+        </div>
+        <h3>Caramel Macchiato</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="hot">
+        <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
+        <div class="menu-image">
+          <img src="images/Tea.jpg" alt="Tea with Milk" loading="lazy">
+        </div>
+        <h3>Tea with Milk</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <!-- COLD COFFEE ITEMS -->
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold1.png" alt="Iced Americano" loading="lazy">
+        </div>
+        <h3>Agave Matcha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold2.png" alt="Iced Latte" loading="lazy">
+        </div>
+        <h3>Iced Coffee Matcha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold3.png" alt="Iced Mocha" loading="lazy">
+        </div>
+        <h3>Matcha Latte</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold4.png" alt="Iced Caramel Macchiato" loading="lazy">
+        </div>
+        <h3>Strawberry Matcha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold5.png" alt="Cold Brew" loading="lazy">
+        </div>
+        <h3>Cookies n’ cream Matcha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold14.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Sea Salt Matcha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold8.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Dark Chocolate</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold9.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Nutella</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold10.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Spanish Latte</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold11.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Caramel Macchiato</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold12.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Coffee Mocha</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold13.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Americano</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cold6.png" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Biscoff Latte</h3>
+        <div class="menu-price"></div>
+      </div>
+
+       <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/cookies.jpg" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Cookies N' Cream</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="iced">
+        <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
+        <div class="menu-image">
+          <img src="images/Iced.jpg" alt="Iced Spanish Latte" loading="lazy">
+        </div>
+        <h3>Iced Creamy Oreo</h3>
+        <div class="menu-price"></div>
+      </div>
+
+
+      <!-- SODA ITEMS -->
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/9.jpg" alt="Lemon Soda" loading="lazy">
+        </div>
+        <h3>Lemon</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/3.jpg" alt="Strawberry Soda" loading="lazy">
+        </div>
+        <h3>Strawberry</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/1.jpg" alt="Blue Ocean Soda" loading="lazy">
+        </div>
+        <h3>BlueBerry</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/7.jpg" alt="Mojito Soda" loading="lazy">
+        </div>
+        <h3>Grape</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/2.jpg" alt="Mojito Soda" loading="lazy">
+        </div>
+        <h3>GreenApple</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/8.jpg" alt="Mojito Soda" loading="lazy">
+        </div>
+        <h3>Lychee</h3>
+        <div class="menu-price"></div>
+      </div>
+
+       <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/4.jpg" alt="Mojito Soda" loading="lazy">
+        </div>
+        <h3>Yoghurt Strawberry</h3>
+        <div class="menu-price"></div>
+      </div>
+
+       <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/5.jpg" alt="Mojito Soda" loading="lazy">
+        </div>
+        <h3>Orange</h3>
+        <div class="menu-price"></div>
+      </div>
+
+      <div class="menu-card" data-category="soda">
+        <div class="menu-card-badge soda-badge"><i class="offline-icon" aria-hidden="true">🥂</i> Soda</div>
+        <div class="menu-image">
+          <img src="images/6.jpg" alt="Mojito Soda" loading="lazy">
+        </div>
+        <h3>Thai Sala</h3>
+        <div class="menu-price"></div>
+      </div>
+
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <div id="contact" class="fade-up delay-2" style="margin-top: 5rem;">
+      <h2 class="section-title">Find Us & Contact</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card fade-up delay-3">
+        <i class="offline-icon" aria-hidden="true">📍</i>
+        <h3>Address</h3>
+        <p>Pob. Talayan,<br>Maguindanao Del Sur,<br>Philippines</p>
+        
+        <!-- BAGONG OPENING HOURS -->
+        <div class="opening-hours">
+          <p style="font-size: 1rem; margin-top: 10px; color: #7a5e44; line-height: 1.5;">
+            <i class="offline-icon" aria-hidden="true">◷</i> <strong>Opening Hours:</strong><br>
+            Mon - Thu: 7am – 9pm<br>
+            Friday: 2pm – 9pm<br>
+            Sat - Sun: 7am – 9pm
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-card fade-up delay-3">
+        <i class="offline-icon" aria-hidden="true">☎</i>
+        <h3>Contact Number</h3>
+        <p><a href="tel:+639557058914">09557058914</a></p>
+        <p><a href="tel:+639559064692">09559064692</a></p>
+        <p style="font-size: 1rem; margin-top: 8px; color: #7a5e44;"><i class="offline-icon" aria-hidden="true">✉</i> hello@rjdcafe.ph</p>
+      </div>
+
+      <div class="contact-card fade-up delay-3">
+        <i class="offline-icon" aria-hidden="true">💬</i>
+        <h3>Message Us</h3>
+        <p><a href="mailto:hello@rjdcafe.ph">hello@rjdcafe.ph</a></p>
+        <p style="font-size: 1rem; margin-top: 8px; color: #7a5e44;">We reply within 24 hours</p>
+      </div>
+    </div>
+
+    <h2 class="section-title fade-up delay-4">Connect with Us</h2>
+    <div class="social-platforms fade-up delay-4">
+      <a href="https://www.facebook.com/leila.makadatu.2024" target="_blank" rel="noopener" class="social-link facebook">
+        <i class="offline-icon" aria-hidden="true">f</i>
+        <span>Facebook</span>
+      </a>
+      <a href="https://tiktok.com/@talayancoffee" target="_blank" rel="noopener" class="social-link tiktok">
+        <i class="offline-icon" aria-hidden="true">♪</i>
+        <span>TikTok</span>
+      </a>
+      <a href="https://www.instagram.com/emj.mk_?vrfl=MW9raXNlOGp6dzU4bA==" target="_blank" rel="noopener" class="social-link instagram">
+        <i class="offline-icon" aria-hidden="true">◎</i>
+        <span>Instagram</span>
+      </a>
+    </div>
+
+    <div class="coffee-highlights fade-up delay-5">
+      <div class="highlight-item">
+        <i class="offline-icon" aria-hidden="true">🌱</i> Organic Beans
+      </div>
+      <div class="highlight-item">
+        <i class="offline-icon" aria-hidden="true">🍪</i> Fresh Pastries
+      </div>
+      <div class="highlight-item">
+        <i class="offline-icon" aria-hidden="true">◉</i> Free Wi-Fi
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><i class="offline-icon" aria-hidden="true">©</i> 2026 RJD Frothy Friend's Cafe — brewed with <i class="offline-icon" aria-hidden="true">♥</i> in Talayan</p>
+    <p style="font-size: 0.9rem; margin-top: 0.8rem; opacity: 0.8;">
+      <i class="offline-icon" aria-hidden="true">☎</i> 09557058914 | <i class="offline-icon" aria-hidden="true">📍</i> Pob. Talayan, Maguindanao Del Sur
+    </p>
+  </footer>
+
+  <p id="offline-status" role="status" style="text-align:center;padding:8px;font-size:14px"></p>
+  <script src="script.js"></script>
+</body>
+</html>
