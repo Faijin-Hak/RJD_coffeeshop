@@ -11,8 +11,11 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="format-detection" content="telephone=no">
   <title>RJD Frothy Friend's Cafe</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=7">
   <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="image" fetchpriority="high" href="images/silde3.jpg">
+  <link rel="preload" as="image" fetchpriority="high" href="images/cold8.jpg">
+  <link rel="preload" as="image" fetchpriority="high" href="images/cold10.jpg">
 </head>
 <body>
   <div class="paper" aria-hidden="true"></div>
@@ -30,9 +33,6 @@
     <div class="hero-slider">
       <div class="slide active" style="background-image: url('images/silde3.jpg');"></div>
       <div class="slide" style="background-image: url('images/slide11.jpg');"></div>
-      <div class="slide" style="background-image: url('images/silde3.jpg');"></div>
-      <div class="slide" style="background-image: url('images/slide3.jpg');"></div>
-      <div class="slide" style="background-image: url('images/slide3.jpg');"></div>
       <div class="hero-overlay"></div>
     </div>
 
@@ -40,13 +40,10 @@
     <div class="slider-dots">
       <span class="dot active" data-slide="0"></span>
       <span class="dot" data-slide="1"></span>
-      <span class="dot" data-slide="2"></span>
-      <span class="dot" data-slide="3"></span>
-      <span class="dot" data-slide="4"></span>
     </div>
 
     <div class="hero-content">
-      <img src="images/logo.png" alt="RJD Frothy Friend's Cafe Logo" class="hero-logo fade-up" onerror="this.style.display='none'">
+      <img src="images/shop-logo.png" alt="RJD Frothy Friend's Cafe Logo" class="hero-logo fade-up" onerror="this.style.display='none'">
       <div class="origin">Talayan &nbsp; · &nbsp; Maguindanao</div>
       <h1>RJD Frothy<br><em>Friend's Cafe</em></h1>
       <a href="#menu" class="btn fade-up delay-2"><i class="offline-icon" aria-hidden="true">☕</i> View Our Menu</a>
@@ -101,7 +98,7 @@
       <div class="menu-card" data-category="hot">
         <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
         <div class="menu-image">
-          <img src="images/nato.jpg" alt="Espresso" loading="lazy">
+          <img src="images/nato.jpg" alt="Espresso" loading="eager">
         </div>
         <h3>Frappuccino</h3>
         <div class="menu-price"></div>
@@ -110,7 +107,7 @@
       <div class="menu-card" data-category="hot">
         <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
         <div class="menu-image">
-          <img src="images/Amirecano.png" alt="Americano" loading="lazy">
+          <img src="images/Amirecano.jpg" alt="Americano" loading="eager">
         </div>
         <h3>Americano</h3>
         <div class="menu-price"></div>
@@ -119,7 +116,7 @@
       <div class="menu-card" data-category="hot">
         <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
         <div class="menu-image">
-          <img src="images/cappuccino.png" alt="Cappuccino" loading="lazy">
+          <img src="images/cappuccino.jpg" alt="Cappuccino" loading="lazy">
         </div>
         <h3>Cappuccino</h3>
         <div class="menu-price"></div>
@@ -146,7 +143,7 @@
       <div class="menu-card" data-category="hot">
         <div class="menu-card-badge hot-badge"><i class="offline-icon" aria-hidden="true">♨</i> Hot</div>
         <div class="menu-image">
-          <img src="images/caramel.png" alt="Caramel Macchiato" loading="lazy">
+          <img src="images/caramel.jpg" alt="Caramel Macchiato" loading="lazy">
         </div>
         <h3>Caramel Macchiato</h3>
         <div class="menu-price"></div>
@@ -165,7 +162,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold1.png" alt="Iced Americano" loading="lazy">
+          <img src="images/cold1.jpg" alt="Iced Americano" loading="lazy">
         </div>
         <h3>Agave Matcha</h3>
         <div class="menu-price"></div>
@@ -174,7 +171,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold2.png" alt="Iced Latte" loading="lazy">
+          <img src="images/cold2.jpg" alt="Iced Latte" loading="lazy">
         </div>
         <h3>Iced Coffee Matcha</h3>
         <div class="menu-price"></div>
@@ -183,7 +180,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold3.png" alt="Iced Mocha" loading="lazy">
+          <img src="images/cold3.jpg" alt="Iced Mocha" loading="lazy">
         </div>
         <h3>Matcha Latte</h3>
         <div class="menu-price"></div>
@@ -192,7 +189,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold4.png" alt="Iced Caramel Macchiato" loading="lazy">
+          <img src="images/cold4.jpg" alt="Iced Caramel Macchiato" loading="lazy">
         </div>
         <h3>Strawberry Matcha</h3>
         <div class="menu-price"></div>
@@ -201,7 +198,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold5.png" alt="Cold Brew" loading="lazy">
+          <img src="images/cold5.jpg" alt="Cold Brew" loading="lazy">
         </div>
         <h3>Cookies n’ cream Matcha</h3>
         <div class="menu-price"></div>
@@ -210,7 +207,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold14.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold14.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Sea Salt Matcha</h3>
         <div class="menu-price"></div>
@@ -219,7 +216,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold8.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold8.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Dark Chocolate</h3>
         <div class="menu-price"></div>
@@ -228,7 +225,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold9.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold9.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Iced Nutella</h3>
         <div class="menu-price"></div>
@@ -237,7 +234,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold10.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold10.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Iced Spanish Latte</h3>
         <div class="menu-price"></div>
@@ -246,7 +243,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold11.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold11.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Iced Caramel Macchiato</h3>
         <div class="menu-price"></div>
@@ -255,7 +252,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold12.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold12.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Iced Coffee Mocha</h3>
         <div class="menu-price"></div>
@@ -264,7 +261,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold13.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold13.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Iced Americano</h3>
         <div class="menu-price"></div>
@@ -273,7 +270,7 @@
       <div class="menu-card" data-category="iced">
         <div class="menu-card-badge iced-badge"><i class="offline-icon" aria-hidden="true">❄</i> Cold</div>
         <div class="menu-image">
-          <img src="images/cold6.png" alt="Iced Spanish Latte" loading="lazy">
+          <img src="images/cold6.jpg" alt="Iced Spanish Latte" loading="lazy">
         </div>
         <h3>Iced Biscoff Latte</h3>
         <div class="menu-price"></div>
@@ -458,6 +455,6 @@
   </footer>
 
   <p id="offline-status" role="status" style="text-align:center;padding:8px;font-size:14px"></p>
-  <script src="script.js"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

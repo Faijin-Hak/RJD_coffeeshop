@@ -2,10 +2,10 @@
 // Ilagay ang photos sa images/. Ang fallback ay dating larawan sa menu.
 // Kopyahin ang isang linya para magdagdag pa ng kape.
 const bestSellers = [
-  { name: "Dark Chocolate", file: "best1.jpg", fallback: "cold8.png" },
-  { name: "Iced Spanish Latte", file: "best2.jpg", fallback: "cold10.png" },
-  { name: "Cookies N' Cream", file: "best3.jpg", fallback: "cookies.jpg" },
-  { name: "Iced Creamy Oreo", file: "best4.jpg", fallback: "Iced.jpg" },
+  { name: "Dark Chocolate", file: "cold8.jpg" },
+  { name: "Iced Spanish Latte", file: "cold10.jpg" },
+  { name: "Cookies N' Cream", file: "cookies.jpg" },
+  { name: "Iced Creamy Oreo", file: "Iced.jpg" },
 ];
 
 (function () {
@@ -25,7 +25,9 @@ const bestSellers = [
     card.innerHTML = '<span class="best-photo"><img alt=""></span><span class="best-caption"></span>';
     card.querySelector('.best-caption').textContent = drink.name;
     const img = card.querySelector('img');
-    loadCafePhoto(img, drink.file, drink.fallback);
+    img.alt = drink.name;
+    img.fetchPriority = row.children.length < 2 ? 'high' : 'auto';
+    img.src = 'images/' + drink.file;
     card.onclick = () => {
       preview.querySelector('.best-photo').replaceWith(card.querySelector('.best-photo').cloneNode(true));
       preview.querySelector('h3').textContent = drink.name;
@@ -54,23 +56,6 @@ const bestSellers = [
 })();
 
 
-// Try the preferred filename first. Missing optional photos never block the menu.
-function loadCafePhoto(image, file, fallback) {
-  const stem = file.replace(/\.[^.]+$/, '');
-  const options = [...new Set([file, ...['jpg','png','webp','jpeg','JPG','PNG','WEBP','JPEG'].map(ext => stem + '.' + ext), fallback].filter(Boolean))];
-  function attempt() {
-    if (options.length) image.src = 'images/' + options.shift();
-    else image.remove();
-  }
-  image.onerror = attempt;
-  image.addEventListener('load', () => {
-    if (image.src.endsWith('/' + file) || !fallback || !image.src.endsWith('/' + fallback)) image.classList.add('custom-photo');
-    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-      navigator.serviceWorker.ready.then(reg => reg.active?.postMessage({type:'SAVE_PHOTO', url:image.src}));
-    }
-  }, {once:true});
-  attempt();
-}
 
 (function() {
   console.log('RJD Frothy Friend\'s Cafe — Auto-slide active');
@@ -227,10 +212,10 @@ function loadCafePhoto(image, file, fallback) {
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   const status = document.getElementById('offline-status');
   status.textContent = 'Preparing offline access…';
-  navigator.serviceWorker.register('./sw.js').then(() => navigator.serviceWorker.ready).then(reg => {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').then(() => navigator.serviceWorker.ready).then(reg => {
     const channel = new MessageChannel();
     channel.port1.onmessage = e => { status.textContent = e.data.ready ? '✓ Ready to use offline' : 'Offline setup incomplete. Check images and reload online.'; };
     reg.active.postMessage('CHECK_OFFLINE', [channel.port2]);
-  }).catch(() => { status.textContent = 'Offline setup failed. Reload while online.'; });
+  }).catch(() => { status.textContent = 'Offline setup failed. Reload while online.'; }));
 }
 
